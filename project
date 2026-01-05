@@ -1,0 +1,32 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+
+    <h1 id="h1"></h1>
+    <h1 id="h2"></h1>
+    <h1 id="h3"></h1>
+    <h1 id="h4"></h1>
+    <h1 id="h5"></h1> 
+    <script>
+        document.getElementById("h1").innerHTML = "Hello, World!";
+        document.write("This is a simple HTML document."+"<br>");
+        x=10;
+        y=20;
+        z=x+y;
+        document.write("the value of x is"+ x +"<br>");
+        document.write("the value of y is"+ y +"<br>");
+        document.write("the value of z is"+ z +"<br>");
+        a=15;
+        b=25;
+        document.getElementById("h2").innerHTML = a+b+"<br>";
+        document.getElementById("h3").innerHTML = a-b+"<br>";
+        document.getElementById("h4").innerHTML = a*b+"<br>";
+        document.getElementById("h5").innerHTML = a/b+"<br>";
+    </script>
+    </body>
+    </html>
